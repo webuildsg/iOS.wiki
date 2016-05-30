@@ -3,7 +3,7 @@
 1. Change **Bundle Identifier**, **Version** and **Team** accordingly
 
   ![image](https://cloud.githubusercontent.com/assets/413879/15648609/39ee2308-269e-11e6-8959-48b4bb79508f.png)
-- Git commit all changes, tag the commit `git tag -a v1.4 -m "my version 1.4"` with version number
+- Git commit all changes, tag the commit `git tag -a v1.2.1 -m "Add accessibility features"` with version number
 - Choose `Generic iOS Device`
   
   ![image](https://cloud.githubusercontent.com/assets/413879/14843994/ddf09d82-0c86-11e6-9091-6a41c046f761.png)
