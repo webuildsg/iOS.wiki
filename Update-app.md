@@ -22,7 +22,7 @@
 - Upload the build in `itunesconnect`
 
   ![image](https://cloud.githubusercontent.com/assets/413879/14844597/03c601d8-0c8b-11e6-95a5-930ade12069e.png)
-- `Submit for Review`
+- Click `Submit for Review`
 - Waiting for Review
 
   ![image](https://cloud.githubusercontent.com/assets/413879/14845028/1f31de26-0c8e-11e6-96b2-54f1f15faa69.png)
