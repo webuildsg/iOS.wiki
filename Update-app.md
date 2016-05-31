@@ -1,4 +1,4 @@
-# Steps to publish
+# Update and release the new version
 
 1. Change **Bundle Identifier** and **Version**
 
